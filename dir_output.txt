@@ -1,0 +1,13 @@
+ Volume in drive C has no label.
+ Volume Serial Number is F08D-3E98
+
+ Directory of c:\Users\LENOVO\Desktop\PSAS.PROJECT
+
+06-01-2026  15:41    <DIR>          .
+06-01-2026  15:14    <DIR>          ..
+06-01-2026  15:15    <DIR>          .vscode
+06-01-2026  15:15    <DIR>          build
+06-01-2026  15:41                 0 dir_output.txt
+06-01-2026  15:27    <DIR>          node_modules
+               1 File(s)              0 bytes
+               5 Dir(s)  118,901,063,680 bytes free
